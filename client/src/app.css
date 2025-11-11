@@ -1,0 +1,13 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+	font-family: 'Parisienne';
+	src: url('/fonts/Parisienne-Regular.ttf') format('truetype');
+	font-weight: 600;
+	font-style: normal;
+}

@@ -1,0 +1,63 @@
+# Python bytecode files
+*.pyc
+*.pyo
+__pycache__/
+
+# Virtual environment folder (you can replace 'venv' with your environment folder name if different)
+venv/
+env/
+.venv/
+
+# Flask instance folder (used for temporary files like database)
+instance/
+
+# Flask config files (local config files, sensitive information)
+config.py
+
+# PyCharm project files
+.idea/
+
+# VSCode project files
+.vscode/
+
+# MacOS Finder metadata
+.DS_Store
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Log files
+*.log
+
+# Flask migrations folder
+migrations/
+
+# SQLite database (or other local databases)
+*.db
+*.sqlite3
+
+# Coverage reports
+.coverage
+*.coverage
+coverage.xml
+*.lcov
+*.ncd
+
+# Test-related files
+nosetests.xml
+test_*.xml
+*.cover
+*.hypothesis/
+
+# Pytest cache
+.cache/
+
+# Pyenv files
+.python-version
+
+# Pycharm's settings
+*.iml
